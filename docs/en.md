@@ -103,3 +103,5 @@ There is no "Stop" button: the gateway has no stop command.
 - No automatic search on the network: type the IP address.
 - No camera, no outputs in on/off mode (shown read only), no access through
   the ismartgate cloud.
+
+ismartgate and its logo are trademarks of Gogogate INC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Gogogate INC.

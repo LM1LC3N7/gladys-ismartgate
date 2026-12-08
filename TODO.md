@@ -166,3 +166,4 @@ AES-128-CBC/PKCS#7 of the JSON array>`, the JSON written as Python's
   or HomeKit; Gladys' `scanNetwork` would need a manifest capture): Milestone 3.
 - **The store validator** (`npx github:GladysAssistant/integration-store .`)
   cannot be run from the agent session: to run by the publication step.
+- 2026-12-08 — Logo: permitted; header logo of https://ismartgate.com/ (https://ismartgate.com/wp-content/uploads/2018/07/ismartgate_header_logo_2x.gif, 378x56, converted to PNG as assets/logo.png because the cover tool takes SVG or PNG); https://ismartgate.com/terms-and-conditions/ only has a general copyright clause on the site content, no clause aimed at logos or marks; no brand or press page found; holder read in the same page: Gogogate INC.

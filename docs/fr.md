@@ -112,3 +112,5 @@ Il n'y a pas de bouton « Arrêter » : la passerelle n'a pas de commande d'arr�
 - Pas de recherche automatique sur le réseau : saisissez l'adresse IP.
 - Pas de caméra, pas de sorties en mode marche/arrêt (affichées en lecture
   seule), pas d'accès par le cloud ismartgate.
+
+ismartgate et son logo sont des marques de Gogogate INC. Cette intégration est non officielle, sans lien avec Gogogate INC. ni approuvée par Gogogate INC.

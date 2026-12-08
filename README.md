@@ -74,9 +74,6 @@ handlers against the SDK's fake Gladys, with a fake clock.
   [LM1LC3N7/gladys-blebox](https://github.com/LM1LC3N7/gladys-blebox) (same
   author, Apache-2.0).
 
-ismartgate and GogoGate are trademarks of their owner, used here only to name
-the compatible products.
-
 ## Releasing
 
 **Actions → Release → Run workflow** (patch / minor / major): bumps the
@@ -88,3 +85,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices (ismartgate, MIT):
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+ismartgate and its logo are trademarks of Gogogate INC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Gogogate INC.

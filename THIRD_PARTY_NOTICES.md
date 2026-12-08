@@ -47,3 +47,5 @@ SOFTWARE.
 `src/app.js` and `src/store.js` (after gladys-blebox and gladys-openevse) come
 from integrations of the same author, under the Apache License 2.0 of this
 repository (the `LICENSE` file).
+
+ismartgate and its logo are trademarks of Gogogate INC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Gogogate INC.
